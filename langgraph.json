@@ -1,0 +1,9 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "single_agent": "./src/lesson1_single_agent.py:build_graph",
+    "supervisor": "./src/lesson2_supervisor.py:build_graph"
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}
